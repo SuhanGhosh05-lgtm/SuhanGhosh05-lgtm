@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **suhanghosh92@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Grinding on DSA currently
+- 🔭 **I’m currently working on:** Machine Learning,System Design and DSA currently
 - 🌱 **I’m currently learning:** Machine Learning
 - 👯 **I’m looking to collaborate on:** Working together as a software engineer
 - 🤔 **I’m looking for help with:** https://xplorago.onrender.com, https://trata-1.onrender.com
